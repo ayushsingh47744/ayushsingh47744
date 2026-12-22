@@ -1,454 +1,165 @@
-<!-- ========================================================= -->
+<div align="center">
 
-<!--                       HERO SECTION                         -->
+# Hi, I'm Ayush Singh 👋
 
-<!-- ========================================================= -->
+### Full-Stack Developer · Generative AI · Cloud & Data Engineering
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,75:1d4ed8,100:06b6d4&height=250&section=header&text=AYUSH%20SINGH&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=58&descSize=18" width="100%"/>
-</p>
+Final-year B.Tech CSE student (2027) | Lucknow, India
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Final-Year+Computer+Science+Student;MERN+Stack+Developer;AI+%26+Generative+AI+Enthusiast;Java+%26+DSA+Problem+Solver;Building+Real-World+Applications+%F0%9F%9A%80" />
-</p>
+I build AI-powered web applications, cloud data pipelines, and analytics dashboards that solve practical problems.
 
-<p align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-singh-00077433b/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thakurayushsingh47744@gmail.com)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/thakurayush8e8n)
+[![Portfolio Code](https://img.shields.io/badge/Portfolio-Code-334155?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushsingh47744/myPortfolio)
 
-<a href="https://github.com/ayushsingh47744">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ayush-singh-00077433b/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/thakurayush8e8n">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="mailto:thakurayushsingh47744@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=ayushsingh47744&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/ayushsingh47744?label=FOLLOWERS&style=for-the-badge&color=2563eb"/>
-</p>
+</div>
 
 ---
 
-# 👨‍💻 About Me
+## About Me
 
-Hi! I'm **Ayush Singh**, a final-year Computer Science student and **MERN Stack Developer** passionate about building modern, scalable and AI-powered applications.
+I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das Institute of Technology and Management, Lucknow (CGPA: **7.93**). My background is in MERN stack development, and I now also build data engineering projects with AWS, Databricks, PySpark and SQL.
 
-I enjoy working across the complete development lifecycle — from designing responsive interfaces to developing REST APIs, managing databases, implementing authentication, integrating payments, and adding AI-powered functionality.
+- **Full-stack:** REST APIs, responsive interfaces, authentication, databases, payments and deployment.
+- **Generative AI:** Gemini-powered learning tools, configurable voice agents and AI-assisted analytics.
+- **Data engineering:** ETL pipelines, Bronze–Silver–Gold architecture, data quality, dimensional modeling, orchestration and reporting.
+- **Problem solving:** Data structures and algorithms in Java.
 
-I'm also actively strengthening my **Data Structures & Algorithms skills using Java** and exploring **Generative AI, LLM applications and scalable backend systems**.
+🏆 Winner — **Solve for Better Bharat, Uttar Pradesh Hackathon (2026)**
 
-### ⚡ Quick Snapshot
+## Featured Projects
 
-|                        |                              |
-| ---------------------- | ---------------------------- |
-| 🎓 **Education**       | Computer Science             |
-| 💻 **Primary Stack**   | MERN                         |
-| ☕ **DSA Language**     | Java                         |
-| 🤖 **Interest**        | AI / Generative AI           |
-| 🌐 **Development**     | Full-Stack Web Development   |
-| 🧠 **Problem Solving** | Data Structures & Algorithms |
-| 📍 **Focus**           | Software Engineering         |
+### ☁️ Cloud & Data Engineering
 
----
-
-# 🛠️ Tech Stack
-
-## 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,python" />
-</p>
-
----
-
-## 🎨 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,redux,tailwind,vite" />
-</p>
-
-**Technologies:** HTML5 • CSS3 • JavaScript • React.js • Redux Toolkit • Tailwind CSS • Vite
-
----
-
-## ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-**Technologies:** Node.js • Express.js • REST APIs • Authentication • API Integration
-
----
-
-## 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-**Technologies:** MongoDB • MySQL • SQL
-
----
-
-## 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-</p>
-
-**AI Technologies:** Gemini API • OpenAI APIs • Pandas • NumPy
-
----
-
-## 🔧 Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
-**Tools:** Git • GitHub • VS Code • Postman • GitHub Actions
-
----
-
-# 🚀 Featured Projects
-
-## 🎓 StudyNotion — E-Learning Platform
-
-<p align="center">
-<img src="https://img.shields.io/badge/MERN-Full--Stack-61DAFB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/EdTech-Platform-2563EB?style=for-the-badge"/>
-</p>
-
-**StudyNotion** is a full-stack e-learning platform built using the MERN stack, designed to provide an interactive environment for students and instructors.
-
-### ✨ Core Features
-
-* 👨‍🎓 Student and instructor roles
-* 📚 Course creation and management
-* 🔐 Authentication and authorization
-* 💳 Razorpay payment integration
-* ☁️ Cloudinary media management
-* 🤖 AI-powered quiz generation
-* ⭐ Course ratings and reviews
-* 📊 Learning progress tracking
-* 🎯 Personalized learning features
-* 🔄 REST API based architecture
-
-### 🧩 Architecture
-
-```text
-                  STUDYNOTION
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-      FRONTEND                  BACKEND
-       React                 Node + Express
-          │                       │
-      Redux Toolkit          REST APIs
-          │                       │
-          └───────────┬───────────┘
-                      │
-                  MongoDB
-                      │
-        ┌─────────────┼─────────────┐
-        │             │             │
-     Cloudinary     Razorpay      Gemini
-```
-
-### 🛠️ Tech Stack
-
-`React.js` `Node.js` `Express.js` `MongoDB`
-
-`Redux Toolkit` `Tailwind CSS` `Razorpay`
-
-`Cloudinary` `Gemini API` `REST APIs`
-
-### 🔗 Project Links
-
-<p>
-<a href="https://study-notion-ed-tech-platform-six.vercel.app/">
-<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-2563EB?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/ayushsingh47744/StudyNotion-Ed-Tech-Platform">
-<img src="https://img.shields.io/badge/💻%20SOURCE%20CODE-0F172A?style=for-the-badge"/>
-</a>
-</p>
-
----
-
-# 🤖 ShifraAI — AI Voice Agent SaaS
-
-<p align="center">
-<img src="https://img.shields.io/badge/AI-Voice%20Agents-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MERN-Full--Stack-61DAFB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SaaS-Platform-2563EB?style=for-the-badge"/>
-</p>
-
-**ShifraAI** is a SaaS platform for creating and deploying AI-powered voice agents that can be embedded into websites.
-
-### ✨ Core Features
-
-* 🤖 AI-powered voice agents
-* 🧠 Context-aware AI responses
-* 🌍 Multilingual conversations
-* 💬 Conversation history
-* 🌐 Website embedding
-* 🔐 User authentication
-* 💳 Subscription payments with Razorpay
-* ⚡ Real-time AI interaction
-* 🔗 REST API integration
-
-### 🧩 Architecture
-
-```text
-                    SHIFRA AI
-                       │
-             ┌─────────┴─────────┐
-             │                   │
-          CLIENT               SERVER
-          React             Node + Express
-             │                   │
-             │               REST APIs
-             │                   │
-             └─────────┬─────────┘
-                       │
-                    MongoDB
-                       │
-             ┌─────────┴─────────┐
-             │                   │
-          Gemini              Razorpay
-           API               Subscriptions
-```
-
-### 🛠️ Tech Stack
-
-`React.js` `Node.js` `Express.js` `MongoDB`
-
-`Gemini API` `Razorpay` `REST APIs`
-
-### 🔗 Project Links
-
-<p>
-<a href="https://shifra-ai-1-xral.onrender.com/">
-<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-2563EB?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/ayushsingh47744/Shifra-Ai">
-<img src="https://img.shields.io/badge/💻%20SOURCE%20CODE-0F172A?style=for-the-badge"/>
-</a>
-</p>
-
----
-
-# 🧠 Data Structures & Algorithms
-
-I primarily use **Java** for DSA and technical interview preparation.
-
-### 📚 Topics
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Arrays-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Strings-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Linked%20Lists-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Stacks%20%26%20Queues-0F172A?style=for-the-badge"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Trees%20%26%20BST-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Graphs-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Recursion-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Backtracking-0F172A?style=for-the-badge"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Greedy-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Dynamic%20Programming-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Sorting-0F172A?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Binary%20Search-0F172A?style=for-the-badge"/>
-
-</p>
-
----
-
-# 💻 Coding Profiles
-
-<p align="center">
-
-<a href="https://github.com/ayushsingh47744">
-<img src="https://img.shields.io/badge/GitHub-Ayush%20Singh-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/thakurayush8e8n">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Ayush%20Singh-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ayush-singh-00077433b/">
-<img src="https://img.shields.io/badge/LinkedIn-Ayush%20Singh-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ayushsingh47744&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&icon_color=38BDF8" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushsingh47744&layout=compact&langs_count=8&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" height="180"/>
-
-</p>
-
----
-
-# 🔥 GitHub Contribution Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ayushsingh47744&theme=dark&hide_border=true&background=0F172A&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsingh47744&bg_color=020617&color=94a3b8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="95%"/>
-
-</p>
-
----
-
-# 🌱 Currently Learning
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/DSA%20with%20Java-F97316?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/System%20Design-334155?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/LLM%20Applications-2563EB?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Cloud%20%26%20Deployment-0891B2?style=for-the-badge"/>
-
-</p>
-
----
-
-# 🎯 What I Love Building
-
-<table align="center">
+<table>
 <tr>
-<td align="center">🤖<br><b>AI Applications</b></td>
-<td align="center">🌐<br><b>Full-Stack Platforms</b></td>
-<td align="center">⚡<br><b>Real-Time Systems</b></td>
-</tr>
-
-<tr>
-<td align="center">🔊<br><b>AI Voice Agents</b></td>
-<td align="center">📚<br><b>EdTech Products</b></td>
-<td align="center">🧠<br><b>ML Applications</b></td>
-</tr>
-
-<tr>
-<td align="center">🏗️<br><b>Backend Systems</b></td>
-<td align="center">🧩<br><b>Problem Solving</b></td>
-<td align="center">🚀<br><b>Developer Tools</b></td>
+<td width="50%" valign="top">
+<h3>MediCare — Healthcare Data Engineering</h3>
+<p>A healthcare analytics pipeline built with Databricks and AWS.</p>
+<ul>
+<li>Processed <strong>55,500 synthetic hospital records</strong> into <strong>54,860 validated admissions</strong>.</li>
+<li>Built a star schema, quality checks and nine Gold reporting tables.</li>
+<li>Published Parquet data to S3, queried it with Athena, and added Step Functions validation and monitoring.</li>
+</ul>
+<p><strong>Stack:</strong> Databricks · PySpark · Delta Lake · AWS S3 · Glue Data Catalog · Athena · Step Functions · Streamlit</p>
+<p><a href="https://github.com/ayushsingh47744/MediCare_Data-Engineering-Project"><strong>Repository →</strong></a> · <a href="https://medicare-dzfw.onrender.com/"><strong>Live dashboard →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>TubeInsights — YouTube Data Pipeline</h3>
+<p>An AWS batch analytics pipeline for YouTube trending data across <strong>10 markets</strong>.</p>
+<ul>
+<li>Combines historical CSV files and YouTube Data API JSON.</li>
+<li>Validates and deduplicates data before publishing three Gold analytics tables.</li>
+<li>Includes channel comparisons, market trends, pipeline monitoring and a Gemini-assisted analytics interface.</li>
+</ul>
+<p><strong>Stack:</strong> AWS S3 · Lambda · Glue · Athena · Step Functions · SNS · PySpark · Streamlit · Gemini</p>
+<p><a href="https://github.com/ayushsingh47744/Youtube-Data-Pipeline"><strong>Repository →</strong></a> · <a href="https://tubeinsights-kizd.onrender.com/"><strong>Live dashboard →</strong></a></p>
+</td>
 </tr>
 </table>
 
----
+### 🤖 Full-Stack & Generative AI
 
-# 📌 Development Focus
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>StudyNotion — AI EdTech Platform</h3>
+<p>A MERN learning management system for students and instructors.</p>
+<ul>
+<li>Course publishing, enrollment, progress tracking and reviews.</li>
+<li>Five Gemini-powered tools: AI tutor, notes-to-quiz, lecture quizzes, learning roadmaps and personalized recommendations.</li>
+<li>JWT/OTP authentication, Razorpay payments and Cloudinary media storage.</li>
+</ul>
+<p><strong>Stack:</strong> React · Redux Toolkit · Node.js · Express · MongoDB · Tailwind CSS · Gemini</p>
+<p><a href="https://github.com/ayushsingh47744/StudyNotion-Ed-Tech-Platform"><strong>Repository →</strong></a> · <a href="https://studynotion-ed-tech-platform-five.vercel.app/"><strong>Live app →</strong></a> · <a href="https://studynotion-ed-tech-platform-five.vercel.app/ai-tools"><strong>AI tools →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Shifra AI — Voice Agent SaaS</h3>
+<p>A configuration-driven platform for building and embedding business-specific AI voice agents.</p>
+<ul>
+<li>Custom agent setup and standalone website widget.</li>
+<li>Gemini-powered responses, browser voice recognition and speech synthesis, and configurable navigation.</li>
+<li>Conversation history, Firebase/JWT authentication, and Free/Pro access with Razorpay payments.</li>
+</ul>
+<p><strong>Stack:</strong> React · Node.js · Express · MongoDB · Gemini · Web Speech API · Firebase · Razorpay</p>
+<p><a href="https://github.com/ayushsingh47744/Shifra-Ai"><strong>Repository →</strong></a> · <a href="https://shifra-ai-1-xral.onrender.com/"><strong>Live app →</strong></a></p>
+</td>
+</tr>
+</table>
 
-```text
-Frontend       → React.js • Redux • Tailwind CSS
-Backend        → Node.js • Express.js • REST APIs
-Database       → MongoDB • MySQL 
-Programming    → Java • JavaScript • Python 
-AI / ML        → Gemini • OpenAI 
-Problem Solving→ DSA • Algorithms • Java
-Tools          → Git • GitHub • VS Code • Postman
-```
+## More Projects
 
----
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [Customer Churn Prediction](https://github.com/ayushsingh47744/Customer-Churn-Prediction-) | Customer segmentation, churn analytics and prediction dashboard using a saved ML pipeline. | Python, pandas, scikit-learn, Streamlit, Plotly |
+| [BrainCare — Authentication Module](https://github.com/ayushsingh47744/AI-Based-Cognitive-Gaming-and-Memory-Assistance-Platform) | Authentication contribution to a cognitive gaming and memory assistance platform, including registration, login and protected routes. | TypeScript, React, Prisma |
+| [ToDo App](https://github.com/ayushsingh47744/ToDo-App) | Full-stack task management with persistent MongoDB storage. | React, Express, MongoDB |
+| [ECOMZY](https://github.com/ayushsingh47744/ECOMZY-App) | Shopping application frontend with Redux state management. | React, Redux, Tailwind CSS |
+| [Paste App](https://github.com/ayushsingh47744/Paste-app) | A notes and paste management web application. | React, Redux, Vite |
+| [Bank Management](https://github.com/ayushsingh47744/Bank-Management) | Python bank management practice project with JSON-based data storage. | Python, JSON |
+| [Personal Portfolio](https://github.com/ayushsingh47744/myPortfolio) | Multi-page portfolio with project, case study and blog pages. | HTML |
 
-# 📫 Let's Connect
+<details>
+<summary><b>Learning repositories</b></summary>
 
-<p align="center">
+- [DSA Bootcamp Java](https://github.com/ayushsingh47744/DSA-Bootcamp-Java) — forked course material for Java, DSA and interview preparation.
+- [JavaScript learning resources](https://github.com/ayushsingh47744/js-hindi-youtube) — repository associated with the Chai aur Code JavaScript series.
 
-<a href="https://github.com/ayushsingh47744">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+</details>
 
-<a href="https://www.linkedin.com/in/ayush-singh-00077433b/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[Browse all my repositories →](https://github.com/ayushsingh47744?tab=repositories)
 
-<a href="https://www.geeksforgeeks.org/profile/thakurayush8e8n">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
+## Technical Skills
 
-<a href="mailto:thakurayushsingh47744@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+| Area | Technologies & concepts |
+| :--- | :--- |
+| **Programming** | Java, JavaScript, Python, SQL, HTML, CSS |
+| **Frontend** | React.js, Redux Toolkit, Tailwind CSS, Vite |
+| **Backend** | Node.js, Express.js, REST APIs, JWT, OTP, Firebase |
+| **Databases** | MongoDB, Mongoose, MySQL |
+| **Cloud & data engineering** | AWS S3, Lambda, Glue, Athena, Step Functions, SNS, CloudWatch, IAM, Databricks, Apache Spark, PySpark, Spark SQL, Delta Lake, Parquet |
+| **Data & analytics** | ETL, medallion architecture, data quality, star schemas, pandas, NumPy, Streamlit, Plotly, scikit-learn |
+| **AI integration** | Google Gemini API, prompt engineering, structured output, Web Speech API |
+| **Developer tools** | Git, GitHub, Postman, VS Code, Vercel, Render, Cloudinary, Razorpay |
+| **Core CS** | Data Structures & Algorithms, OOP, DBMS, Computer Networks |
 
-</p>
+## Experience
 
----
+**Full-Stack Developer Intern — UptoSkills**  
+*New Delhi | April–May 2026*
 
-# 💬 Open To
+- Developed reusable React components and managed application state with Redux Toolkit.
+- Integrated Express REST APIs and MongoDB, implemented JWT-protected routes, and resolved API and authentication issues.
 
-```text
-✓ Full-Stack Development Opportunities
-✓ Software Engineering Roles
-✓ MERN Stack Projects
-✓ AI / Generative AI Projects
-✓ Collaborative Development
-✓ Open-Source Contributions
-```
+**Full Stack Developer Trainee — GRAStech**  
+*Lucknow | June–July 2026*
 
----
+- Built responsive React interfaces and integrated backend REST APIs.
+- Worked on full-stack application development, database integration, testing and debugging.
 
-<p align="center">
-  <b>Thanks for visiting my profile! 🚀</b>
-</p>
+## Education & Achievements
 
-<p align="center">
-  <i>Building. Learning. Solving. Repeating.</i>
-</p>
+- **B.Tech, Computer Science and Engineering** — Babu Banarasi Das Institute of Technology and Management, Lucknow | 2023–2027 | CGPA: **7.93**
+- **Hackathon Winner** — ISGBB Uttar Pradesh Hackathon, *Solve for Better Bharat*, Lucknow, 26 November 2026 (powered by Capgemini; implemented by BharatCares and SRF Foundation).
+- **Certifications:** Core Java Programming (Udemy) · Java with DSA (Physics Wallah) · Python (GeeksforGeeks)
 
-<br>
+## Currently Exploring
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,75:1d4ed8,100:06b6d4&height=140&section=footer" width="100%"/>
-</p>
+- Cloud-native data engineering, distributed data processing and scalable analytics.
+- Reliable data pipelines, automated data quality checks and workflow orchestration.
+- Practical LLM integration and dependable full-stack AI applications.
+
+## Let's Connect
+
+I'm open to entry-level software engineering, full-stack development, cloud/data engineering and AI integration opportunities, as well as collaborative projects.
+
+- **LinkedIn:** [Ayush Singh](https://www.linkedin.com/in/ayush-singh-00077433b/)
+- **Email:** [thakurayushsingh47744@gmail.com](mailto:thakurayushsingh47744@gmail.com)
+- **Coding practice:** [GeeksforGeeks](https://www.geeksforgeeks.org/profile/thakurayush8e8n)
+
+<div align="center">
+
+**Thanks for visiting my profile!**
+
+</div>
