@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./ayush.gif" width="100%" alt="Hi, I'm Ayush Singh" />
+<a href="#featured-projects"><img src="./banner.png" width="100%" alt="Hi, I’m Ayush Singh — view featured projects" /></a>
+
+[Featured Projects](#featured-projects) · [Other Projects](#other-projects) · [Contact](mailto:thakurayushsingh47744@gmail.com)
 
 ### Full-Stack Developer · Generative AI · Cloud & Data Engineering
 
@@ -88,7 +90,14 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 </tr>
 </table>
 
-## More Projects
+## Other Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [AlignCV](https://github.com/ayushsingh47744/AlignCV) | Scores a resume against a job description, flags missing skills and offers optional AI suggestions for rewriting project bullets. | React, Node.js, Express, MongoDB, Gemini, AWS EC2 |
+
+<details>
+<summary>Explore 7 more projects</summary>
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
@@ -99,6 +108,8 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 | [Paste App](https://github.com/ayushsingh47744/Paste-app) | A notes and paste management web application. | React, Redux, Vite |
 | [Bank Management](https://github.com/ayushsingh47744/Bank-Management) | Python bank management practice project with JSON-based data storage. | Python, JSON |
 | [Personal Portfolio](https://github.com/ayushsingh47744/myPortfolio) | Multi-page portfolio with project, case study and blog pages. | HTML |
+
+</details>
 
 <details>
 <summary><b>Learning repositories</b></summary>
@@ -124,8 +135,6 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-20232A?style=for-the-badge&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-20232A?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-155E75?style=for-the-badge)
 
-**Concepts:** Authentication, OTP, database modeling and API integration.
-
 ### Cloud & AWS Services
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge) ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white) ![AWS Glue](https://img.shields.io/badge/AWS%20Glue-8C4FFF?style=for-the-badge) ![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-8C4FFF?style=for-the-badge) ![Step Functions](https://img.shields.io/badge/Step%20Functions-D63384?style=for-the-badge) ![SNS](https://img.shields.io/badge/SNS-D63384?style=for-the-badge) ![CloudWatch](https://img.shields.io/badge/CloudWatch-D63384?style=for-the-badge) ![IAM](https://img.shields.io/badge/IAM-DD344C?style=for-the-badge)
@@ -134,13 +143,9 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge) ![Spark SQL](https://img.shields.io/badge/Spark%20SQL-E25A1C?style=for-the-badge) ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0072CE?style=for-the-badge) ![Parquet](https://img.shields.io/badge/Parquet-326CE5?style=for-the-badge&logo=apacheparquet&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-5272B4?style=for-the-badge&logo=numpy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
-**Concepts:** ETL pipelines, medallion architecture, data quality, dimensional modeling and orchestration.
-
 ### Generative AI & Machine Learning
 
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-4338CA?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-155E75?style=for-the-badge) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Web Speech API](https://img.shields.io/badge/Web%20Speech%20API-0F766E?style=for-the-badge)
-
-**Concepts:** Structured AI responses, model API integration and retrieval-augmented generation (currently exploring).
 
 ### Development & Deployment Tools
 
@@ -149,20 +154,6 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 **Core CS:** Data Structures & Algorithms · OOP · DBMS · Computer Networks
 
 ---
-
-## Experience
-
-**Full-Stack Developer Intern — UptoSkills**  
-*New Delhi | April–May 2026*
-
-- Developed reusable React components and managed application state with Redux Toolkit.
-- Integrated Express REST APIs and MongoDB, implemented JWT-protected routes, and resolved API and authentication issues.
-
-**Full Stack Developer Trainee — GRAStech**  
-*Lucknow | June–July 2026*
-
-- Built responsive React interfaces and integrated backend REST APIs.
-- Worked on full-stack application development, database integration, testing and debugging.
 
 ## Education & Achievements
 
@@ -210,7 +201,5 @@ I'm open to entry-level software engineering, full-stack development, cloud/data
 <div align="center">
 
 **Thanks for visiting my profile!**
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10223A,60:145B74,100:0E7490&amp;height=90&amp;section=footer" />
 
 </div>
