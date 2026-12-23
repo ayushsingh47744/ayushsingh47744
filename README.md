@@ -95,12 +95,6 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
 | [AlignCV](https://github.com/ayushsingh47744/AlignCV) | Scores a resume against a job description, flags missing skills and offers optional AI suggestions for rewriting project bullets. | React, Node.js, Express, MongoDB, Gemini, AWS EC2 |
-
-<details>
-<summary>Explore 7 more projects</summary>
-
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
 | [Customer Churn Prediction](https://github.com/ayushsingh47744/Customer-Churn-Prediction-) | Customer segmentation, churn analytics and prediction dashboard using a saved ML pipeline. | Python, pandas, scikit-learn, Streamlit, Plotly |
 | [BrainCare — Authentication Module](https://github.com/ayushsingh47744/AI-Based-Cognitive-Gaming-and-Memory-Assistance-Platform) | Authentication contribution to a cognitive gaming and memory assistance platform, including registration, login and protected routes. | TypeScript, React, Prisma |
 | [ToDo App](https://github.com/ayushsingh47744/ToDo-App) | Full-stack task management with persistent MongoDB storage. | React, Express, MongoDB |
@@ -108,8 +102,6 @@ I'm pursuing a B.Tech in Computer Science and Engineering at Babu Banarasi Das I
 | [Paste App](https://github.com/ayushsingh47744/Paste-app) | A notes and paste management web application. | React, Redux, Vite |
 | [Bank Management](https://github.com/ayushsingh47744/Bank-Management) | Python bank management practice project with JSON-based data storage. | Python, JSON |
 | [Personal Portfolio](https://github.com/ayushsingh47744/myPortfolio) | Multi-page portfolio with project, case study and blog pages. | HTML |
-
-</details>
 
 <details>
 <summary><b>Learning repositories</b></summary>
